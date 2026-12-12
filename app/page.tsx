@@ -1,13 +1,13 @@
-import Counter from '@/components/common/Counter';
+import Header from "@/components/common/Header";
+import HeroSection from "@/components/home/HeroSection";
 
 export default function Home() {
 
   return (
     <main>
-      <h1>Welcome to Mahesh Koti's Website</h1>
+      <Header/>
 
-      <Counter />
-
+      <HeroSection/>
     </main>
   );
 }
